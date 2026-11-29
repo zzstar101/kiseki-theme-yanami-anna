@@ -1,0 +1,34 @@
+{
+  "$schema": "https://kisekiterm.dev/schemas/manifest.v1.schema.json",
+  "schemaVersion": 1,
+  "id": "yanami-anna",
+  "name": "Yanami Anna",
+  "nameI18n": {
+    "en": "Yanami Anna",
+    "zh": "八奈见杏菜"
+  },
+  "subtitle": "败犬蓝夏 · 八奈见杏菜深蓝波子汽水与 4K 吃货物语",
+  "subtitleI18n": {
+    "zh": "败犬蓝夏 · 八奈见杏菜深蓝波子汽水与 4K 吃货物语",
+    "en": "Yanami Anna · Deep cerulean summer, soda bubbles & 4K losing-heroine charm"
+  },
+  "version": "1.0.0",
+  "appearance": "dark",
+  "category": "universal",
+  "tunedFor": ["pi"],
+  "pairedTheme": null,
+  "tags": ["anime", "makeine", "cerulean", "soda", "dark", "live-shader", "coding-agent"],
+  "authors": [
+    { "name": "zzstar101", "url": "https://github.com/zzstar101" }
+  ],
+  "license": "MIT",
+  "creditsFile": "CREDITS.md",
+  "layers": ["palette", "syntax", "ui", "markdown", "agent", "atmosphere", "typography", "overrides"],
+  "minEngineVersion": "2.0.0",
+  "preview": "previews/preview.png",
+  "provenance": {
+    "wallpaperOrigin": "licensed",
+    "shaderOrigin": "original",
+    "sourceRepo": "https://github.com/zzstar101/kiseki-theme-yanami-anna"
+  }
+}
